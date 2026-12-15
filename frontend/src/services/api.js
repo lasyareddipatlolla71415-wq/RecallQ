@@ -1,0 +1,2 @@
+const base=import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000';
+export async function api(path,{token,method='GET',body}={}){const r=await fetch(base+path,{method,headers:{...(body?{'Content-Type':'application/json'}:{}),...(token?{Authorization:`Bearer ${token}`}:{})},...(body?{body:JSON.stringify(body)}:{})});const data=await r.json().catch(()=>({}));if(!r.ok)throw new Error(typeof data.detail==='string'?data.detail:Array.isArray(data.detail)?data.detail.map(x=>x.msg).join('; '):`Request failed (${r.status})`);return data;}
