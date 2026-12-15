@@ -1,7 +1,16 @@
 import sqlite3
 from pathlib import Path
 
-DB_NAME = Path(__file__).resolve().parent / "recallq.db"
+import os
+
+DB_NAME = Path(
+    os.getenv(
+        "DATABASE_PATH",
+        str(Path(__file__).resolve().parent / "recallq.db")
+    )
+)
+
+DB_NAME.parent.mkdir(parents=True, exist_ok=True)
 
 
 def get_connection():
