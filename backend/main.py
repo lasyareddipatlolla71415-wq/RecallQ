@@ -1,3 +1,4 @@
+
 import os
 
 from pathlib import Path
@@ -16,6 +17,7 @@ from memory_routes import router as memory_router
 from analytics_routes import router as analytics_router
 
 from init_db import initialize_database
+from create_admin import bootstrap_admin
 
 
 load_dotenv(Path(__file__).resolve().parent / ".env")
@@ -24,6 +26,7 @@ load_dotenv(Path(__file__).resolve().parent / ".env")
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     initialize_database()
+    bootstrap_admin()
     yield
 
 
