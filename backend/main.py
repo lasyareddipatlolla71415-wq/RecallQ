@@ -31,7 +31,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(
-    title="RecallQ API",
+    title="RecallIQ API",
     description="AI Customer Support That Remembers",
     version="1.0.0",
     lifespan=lifespan
@@ -73,7 +73,7 @@ app.include_router(analytics_router)
 @app.get("/")
 def root():
     return {
-        "application": "RecallQ",
+        "application": "RecallIQ",
         "tagline": "AI Customer Support That Remembers",
         "version": "1.0.0",
         "status": "running"
@@ -84,5 +84,5 @@ def root():
 def health():
     return {
         "status": "healthy",
-        "service": "RecallQ Backend"
+        "service": "RecallIQ Backend"
     }

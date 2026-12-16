@@ -21,7 +21,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 
 SYSTEM_PROMPT = """
-You are RecallQ, a professional customer support assistant
+You are RecallIQ, a professional customer support assistant
 with persistent customer memory.
 
 RESPONSE RULES:
@@ -54,7 +54,7 @@ SUPPORT RULES:
 16. Never claim that you contacted a technician,
     created a ticket or performed an external action.
 17. If human support is needed, recommend using
-    the RecallQ support ticket feature.
+    the RecallIQ support ticket feature.
 18. Never claim an issue is resolved without confirmation.
 19. Ask a short follow-up question only when necessary.
 

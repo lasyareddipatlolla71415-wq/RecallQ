@@ -16,7 +16,7 @@ try:
         messages=[
             {
                 "role": "system",
-                "content": "You are RecallQ, a helpful AI customer support assistant."
+                "content": "You are RecallIQ, a helpful AI customer support assistant."
             },
             {
                 "role": "user",
@@ -26,7 +26,7 @@ try:
     )
 
     print("\nGroq API Connected Successfully!")
-    print("\nRecallQ Response:")
+    print("\nRecallIQ Response:")
     print(response.choices[0].message.content)
 
 except Exception as e:

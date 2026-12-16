@@ -148,7 +148,7 @@ def initialize_database():
         conn.commit()
 
         print("----------------------------------------")
-        print("RecallQ database initialized successfully.")
+        print("RecallIQ database initialized successfully.")
         print("----------------------------------------")
 
     except Exception:

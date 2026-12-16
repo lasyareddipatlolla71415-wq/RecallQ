@@ -6,7 +6,7 @@ from memory import (
 
 user_id = 1
 
-print("\n===== RECALLQ MEMORY TEST =====")
+print("\n===== RECALLIQ MEMORY TEST =====")
 
 # Get customer's unique memory bank
 bank_id = get_memory_bank(user_id)

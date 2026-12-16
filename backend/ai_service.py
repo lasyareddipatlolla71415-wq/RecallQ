@@ -37,7 +37,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 
 SYSTEM_PROMPT = """
-You are RecallQ, a professional AI customer
+You are RecallIQ, a professional AI customer
 support assistant with persistent memory.
 
 GENERAL RESPONSE RULES:

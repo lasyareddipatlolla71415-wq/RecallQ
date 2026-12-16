@@ -7,7 +7,7 @@ from memory import (
 rahul_id = 1
 priya_id = 2
 
-print("\n===== RECALLQ MEMORY ISOLATION TEST =====")
+print("\n===== RECALLIQ MEMORY ISOLATION TEST =====")
 
 # Get both customer memory banks
 rahul_bank = get_memory_bank(rahul_id)

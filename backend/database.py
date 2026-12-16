@@ -69,7 +69,7 @@ def create_tables():
         """)
 
         conn.commit()
-        print("RecallQ database created successfully!")
+        print("RecallIQ database created successfully!")
         print("All 4 tables are ready.")
 
     finally:

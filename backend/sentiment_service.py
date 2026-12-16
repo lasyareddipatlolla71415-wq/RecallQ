@@ -114,6 +114,6 @@ if __name__ == "__main__":
 
     result = analyze_sentiment(message)
 
-    print("\n--- RecallQ Sentiment Analysis ---\n")
+    print("\n--- RecallIQ Sentiment Analysis ---\n")
 
     print(json.dumps(result, indent=4))

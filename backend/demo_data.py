@@ -65,7 +65,7 @@ DEMO_CUSTOMERS = [
 
 if __name__ == "__main__":
 
-    print("RecallQ Synthetic Demo Dataset")
+    print("RecallIQ Synthetic Demo Dataset")
     print("=" * 50)
 
     for customer in DEMO_CUSTOMERS:

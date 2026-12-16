@@ -41,7 +41,7 @@ def save_admin(email, hashed_password):
             VALUES (?, ?, ?, ?, ?)
             """,
             (
-                "RecallQ Admin",
+                "RecallIQ Admin",
                 email,
                 hashed_password,
                 "admin",

@@ -98,7 +98,7 @@ def create_demo_customer(customer):
 
 if __name__ == "__main__":
 
-    print("\nRecallQ Synthetic Demo Data Seeder")
+    print("\nRecallIQ Synthetic Demo Data Seeder")
 
     completed = 0
     synced = 0

@@ -41,7 +41,7 @@ ALLOWED_ITEMS = {
 
 
 SYSTEM_PROMPT = """
-You are RecallQ's customer environment extractor.
+You are RecallIQ's customer environment extractor.
 
 Extract device and technical environment details
 explicitly stated by the customer.
@@ -224,6 +224,6 @@ if __name__ == "__main__":
 
     result = extract_environment(message)
 
-    print("\n--- RecallQ Environment Extraction ---\n")
+    print("\n--- RecallIQ Environment Extraction ---\n")
 
     print(json.dumps(result, indent=4))

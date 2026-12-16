@@ -1,19 +1,19 @@
-# RecallQ — AI Customer Support That Remembers
+# RecallIQ — AI Customer Support That Remembers
 
 **Never start from zero.**
 
-RecallQ is a memory-powered AI customer support platform that learns from previous customer interactions, successful solutions, failed troubleshooting attempts, technical environments, support tickets, and human-agent resolutions.
+RecallIQ is a memory-powered AI customer support platform that learns from previous customer interactions, successful solutions, failed troubleshooting attempts, technical environments, support tickets, and human-agent resolutions.
 
-Built using Hindsight and Groq, RecallQ transforms isolated support conversations into a continuous, personalized customer support experience.
+Built using Hindsight and Groq, RecallIQ transforms isolated support conversations into a continuous, personalized customer support experience.
 
 ## Live Project
 
 | Resource | Link |
 |---|---|
-| Live Website | [Launch RecallQ](https://recall-q-eta.vercel.app/) |
-| Backend API | [RecallQ API](https://recallq-backend.onrender.com/) |
-| API Documentation | [Swagger Documentation](https://recallq-backend.onrender.com/docs) |
-| GitHub Repository | [Source Code](https://github.com/lasyareddipatlolla71415-wq/RecallQ) |
+| Live Website | [Launch RecallIQ](https://recall-q-eta.vercel.app/) |
+| Backend API | [RecallIQ API](https://RecallIQ-backend.onrender.com/) |
+| API Documentation | [Swagger Documentation](https://RecallIQ-backend.onrender.com/docs) |
+| GitHub Repository | [Source Code](https://github.com/lasyareddipatlolla71415-wq/RecallIQ) |
 
 ## Hackathon Theme
 
@@ -39,9 +39,9 @@ This results in:
 
 ## Our Solution
 
-RecallQ combines AI-powered assistance with persistent customer-specific memory to provide contextual and personalized technical support.
+RecallIQ combines AI-powered assistance with persistent customer-specific memory to provide contextual and personalized technical support.
 
-Instead of treating every conversation as a new interaction, RecallQ retrieves relevant historical experiences and uses them to inform its recommendations.
+Instead of treating every conversation as a new interaction, RecallIQ retrieves relevant historical experiences and uses them to inform its recommendations.
 
 The system learns from customer-reported outcomes and human-agent resolutions without requiring model retraining.
 
@@ -92,7 +92,7 @@ The system learns from customer-reported outcomes and human-agent resolutions wi
 
 ### 1. Explainable Memory Intelligence
 
-RecallQ makes retrieved historical context visible by displaying AI-selected supporting evidence from:
+RecallIQ makes retrieved historical context visible by displaying AI-selected supporting evidence from:
 
 - Hindsight memories
 - Previous customer conversations
@@ -101,13 +101,13 @@ RecallQ makes retrieved historical context visible by displaying AI-selected sup
 
 This allows customers and support agents to inspect the historical information associated with an AI-generated recommendation.
 
-Unlike conventional chatbots that only display an answer, RecallQ exposes relevant supporting records.
+Unlike conventional chatbots that only display an answer, RecallIQ exposes relevant supporting records.
 
 These references are AI-selected evidence, not independently verified explanations of internal model reasoning.
 
 ### 2. Learning Evolution Dashboard
 
-RecallQ visualizes how customer support knowledge accumulates over time.
+RecallIQ visualizes how customer support knowledge accumulates over time.
 
 The dashboard includes:
 
@@ -164,10 +164,10 @@ flowchart TD
     O --> M
 ```
 
-## How RecallQ Learns
+## How RecallIQ Learns
 
 1. A customer reports a technical issue.
-2. RecallQ identifies the authenticated customer.
+2. RecallIQ identifies the authenticated customer.
 3. Relevant customer-specific memories are retrieved from Hindsight.
 4. Available conversation, environment, and ticket context is collected.
 5. Groq generates a contextual support response.
@@ -181,11 +181,11 @@ This creates a continuous feedback-driven memory loop.
 
 ## Hindsight Integration
 
-Hindsight is the central persistent memory layer of RecallQ.
+Hindsight is the central persistent memory layer of RecallIQ.
 
 ### Retain
 
-RecallQ stores customer-specific experiences, including:
+RecallIQ stores customer-specific experiences, including:
 
 - Successful solutions
 - Failed troubleshooting attempts
@@ -196,7 +196,7 @@ RecallQ stores customer-specific experiences, including:
 
 ### Recall
 
-During future interactions, RecallQ retrieves relevant memories associated with the authenticated customer.
+During future interactions, RecallIQ retrieves relevant memories associated with the authenticated customer.
 
 Retrieved information is provided as historical context to the language model.
 
@@ -208,7 +208,7 @@ Memory retrieval and retention are associated with the authenticated customer's 
 
 ### Feedback-Driven Improvement
 
-RecallQ uses reported outcomes to inform future recommendations.
+RecallIQ uses reported outcomes to inform future recommendations.
 
 A previously successful solution can be prioritized, while previously unsuccessful troubleshooting can be avoided when relevant.
 
@@ -233,7 +233,7 @@ A customer reports:
 
 > I am using a Dell Inspiron laptop with Windows 11. My Wi-Fi keeps disconnecting. Restarting the router did not help.
 
-RecallQ provides troubleshooting recommendations.
+RecallIQ provides troubleshooting recommendations.
 
 ### Interaction 2 — Customer Feedback
 
@@ -241,7 +241,7 @@ The customer reports the following simulated outcome:
 
 > Updating the wireless adapter driver resolved my Wi-Fi issue. Restarting the router did not help.
 
-RecallQ retains this experience using Hindsight.
+RecallIQ retains this experience using Hindsight.
 
 ### Interaction 3 — Returning Customer
 
@@ -249,13 +249,13 @@ The customer asks:
 
 > My Wi-Fi keeps disconnecting again. What solution worked for me last time?
 
-With memory enabled, RecallQ can retrieve the previous successful driver update and the unsuccessful router restart.
+With memory enabled, RecallIQ can retrieve the previous successful driver update and the unsuccessful router restart.
 
-With memory disabled, RecallQ cannot retrieve the previous solution and provides general troubleshooting recommendations.
+With memory disabled, RecallIQ cannot retrieve the previous solution and provides general troubleshooting recommendations.
 
 ### Interaction 4 — Human Support
 
-If the issue remains unresolved, RecallQ can create a support ticket.
+If the issue remains unresolved, RecallIQ can create a support ticket.
 
 An administrator can update the ticket, record a resolution, and synchronize the resolution with Hindsight for future retrieval.
 
@@ -263,7 +263,7 @@ All demonstration outcomes use fictional or simulated customer data.
 
 ## Business Impact
 
-RecallQ is designed to address repetitive support workflows in:
+RecallIQ is designed to address repetitive support workflows in:
 
 - IT helpdesks
 - SaaS customer support
@@ -295,8 +295,8 @@ These are intended business benefits, not measured production outcomes.
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/lasyareddipatlolla71415-wq/RecallQ.git
-cd RecallQ
+git clone https://github.com/lasyareddipatlolla71415-wq/RecallIQ.git
+cd RecallIQ
 ```
 
 ### Backend Setup — Windows PowerShell
@@ -317,7 +317,7 @@ GROQ_API_KEY=your_groq_api_key
 GROQ_MODEL=openai/gpt-oss-120b
 HINDSIGHT_API_KEY=your_hindsight_api_key
 HINDSIGHT_API_URL=https://api.hindsight.ai
-HINDSIGHT_BANK_ID=RecallQ
+HINDSIGHT_BANK_ID=RecallIQ
 JWT_SECRET_KEY=your_generated_secret
 ```
 
@@ -383,7 +383,7 @@ npm run build
 
 ## Cloud Deployment
 
-RecallQ uses a split frontend and backend deployment architecture.
+RecallIQ uses a split frontend and backend deployment architecture.
 
 ### Backend — Render
 
@@ -397,7 +397,7 @@ Additional deployment configuration:
 
 ```env
 FRONTEND_URL=https://recall-q-eta.vercel.app
-DATABASE_PATH=/tmp/recallq.db
+DATABASE_PATH=/tmp/RecallIQ.db
 PYTHON_VERSION=3.14.0
 ```
 
@@ -411,7 +411,7 @@ PYTHON_VERSION=3.14.0
 Frontend environment variable:
 
 ```env
-VITE_API_URL=https://recallq-backend.onrender.com
+VITE_API_URL=https://RecallIQ-backend.onrender.com
 ```
 
 Backend API credentials must never be included in frontend environment variables.
@@ -456,11 +456,11 @@ The review identified improvement opportunities related to:
 - Memory reliability
 - Backend architecture
 
-These findings informed subsequent improvements to the RecallQ implementation.
+These findings informed subsequent improvements to the RecallIQ implementation.
 
 ## Security and Privacy
 
-RecallQ incorporates:
+RecallIQ incorporates:
 
 - Argon2 password hashing
 - JWT-based authentication
@@ -521,9 +521,9 @@ Use fictional demonstration data rather than sensitive customer information.
 
 ## Project Vision
 
-RecallQ aims to transform customer support from isolated conversations into a continuous, intelligent, memory-powered support experience.
+RecallIQ aims to transform customer support from isolated conversations into a continuous, intelligent, memory-powered support experience.
 
-By remembering what worked, recognizing what failed, and preserving relevant customer context, RecallQ demonstrates how persistent memory can make AI-powered support more useful over time.
+By remembering what worked, recognizing what failed, and preserving relevant customer context, RecallIQ demonstrates how persistent memory can make AI-powered support more useful over time.
 
 ## Acknowledgements
 
@@ -535,6 +535,6 @@ By remembering what worked, recognizing what failed, and preserving relevant cus
 
 ## Project Tagline
 
-**RecallQ — AI Customer Support That Remembers.**
+**RecallIQ — AI Customer Support That Remembers.**
 
 **Never start from zero.**

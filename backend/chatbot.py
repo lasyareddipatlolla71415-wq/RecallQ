@@ -49,7 +49,7 @@ def generate_response(message, use_memory=True):
         memory = recall_memory(message)
 
     system_prompt = f"""
-    You are RecallQ, an intelligent AI customer support assistant.
+    You are RecallIQ, an intelligent AI customer support assistant.
 
     The customer is Rahul, customer ID CUST001.
 
@@ -79,7 +79,7 @@ def generate_response(message, use_memory=True):
 
 # Start chatbot
 print("=" * 50)
-print("RecallQ - AI Customer Support That Remembers")
+print("RecallIQ - AI Customer Support That Remembers")
 print("=" * 50)
 
 while True:
@@ -87,7 +87,7 @@ while True:
     message = input("\nCustomer: ")
 
     if message.lower().strip() == "exit":
-        print("Thank you for using RecallQ!")
+        print("Thank you for using RecallIQ!")
         break
 
     if not message.strip():

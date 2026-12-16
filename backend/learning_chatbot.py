@@ -87,7 +87,7 @@ def generate_response(message):
     memory = recall_memory(message)
 
     system_prompt = f"""
-    You are RecallQ, an intelligent customer support assistant.
+    You are RecallIQ, an intelligent customer support assistant.
 
     Customer Name: {CUSTOMER_NAME}
     Customer ID: {CUSTOMER_ID}
@@ -118,9 +118,9 @@ def generate_response(message):
     return response.choices[0].message.content
 
 
-# Start RecallQ
+# Start RecallIQ
 print("=" * 55)
-print("RecallQ - AI Customer Support That Remembers")
+print("RecallIQ - AI Customer Support That Remembers")
 print("Automatic Learning Enabled")
 print("=" * 55)
 
@@ -129,7 +129,7 @@ while True:
     message = input("\nCustomer: ").strip()
 
     if message.lower() == "exit":
-        print("\nThank you for using RecallQ!")
+        print("\nThank you for using RecallIQ!")
         break
 
     if not message:
@@ -139,7 +139,7 @@ while True:
 
         solution = generate_response(message)
 
-        print("\nRecallQ:")
+        print("\nRecallIQ:")
         print(solution)
 
         print("\nDid the suggested solution work?")
@@ -163,7 +163,7 @@ while True:
                     actual_result
                 )
 
-                print("RecallQ: I will remember this for next time!")
+                print("RecallIQ: I will remember this for next time!")
             else:
                 print("No confirmed solution provided. Memory not saved.")
 
@@ -181,7 +181,7 @@ while True:
                     actual_result
                 )
 
-                print("RecallQ: I will remember what did not work.")
+                print("RecallIQ: I will remember what did not work.")
             else:
                 print("No confirmed outcome provided. Memory not saved.")
 
