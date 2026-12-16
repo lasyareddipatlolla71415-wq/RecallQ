@@ -42,11 +42,11 @@ const SESSION_KEY = 'recallq.session';
 
 function readSession() {
   try {
-    const saved = JSON.parse(sessionStorage.getItem(SESSION_KEY));
+    const saved = JSON.parse(localStorage.getItem(SESSION_KEY));
     if (!saved?.access_token || !saved?.user) return null;
     const payload = JSON.parse(atob(saved.access_token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
     if (!Number.isFinite(payload.exp) || payload.exp * 1000 <= Date.now()) {
-      sessionStorage.removeItem(SESSION_KEY);
+      localStorage.removeItem(SESSION_KEY);
       return null;
     }
     return saved;
@@ -58,11 +58,11 @@ function readSession() {
 export default function App() {
   const [session, setSession] = useState(readSession);
   function login(data) {
-    try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(data)); } catch { /* Storage unavailable */ }
+    try { localStorage.setItem(SESSION_KEY, JSON.stringify(data)); } catch { /* Storage unavailable */ }
     setSession(data);
   }
   function logout() {
-    try { sessionStorage.removeItem(SESSION_KEY); } catch { /* Storage unavailable */ }
+    try { localStorage.removeItem(SESSION_KEY); } catch { /* Storage unavailable */ }
     setSession(null);
   }
   useEffect(() => {
@@ -71,7 +71,7 @@ export default function App() {
     api('/auth/me', {token: session.access_token}).then(user => {
       if (!active) return;
       const updated = {...session, user: user.user ?? user};
-      try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(updated)); } catch { /* Storage unavailable */ }
+      try { localStorage.setItem(SESSION_KEY, JSON.stringify(updated)); } catch { /* Storage unavailable */ }
       setSession(updated);
     }).catch(() => { if (active) logout(); });
     return () => { active = false; };
